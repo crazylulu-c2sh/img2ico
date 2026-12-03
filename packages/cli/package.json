@@ -17,7 +17,7 @@
   "dependencies": {
     "@img2ico/core": "workspace:*",
     "commander": "^15.1.0",
-    "sharp": "^0.35.5"
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
